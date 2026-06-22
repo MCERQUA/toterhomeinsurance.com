@@ -2,7 +2,7 @@
 
 export const SITE = {
   name: "Toter Home Insurance",
-  legalName: "Toter Home Insurance (by Contractors Choice Agency)",
+  legalName: "Toter Home Insurance",
   domain: "toterhomeinsurance.com",
   url: "https://toterhomeinsurance.com",
   tagline: "Insurance for Toter Homes & Race Team Haulers",

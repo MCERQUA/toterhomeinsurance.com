@@ -67,7 +67,7 @@ export function Footer() {
 
       <div className="border-t border-white/10">
         <div className="container-wide py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/60">
-          <p>© {year} {SITE.name}. A division of Contractors Choice Agency. All rights reserved.</p>
+          <p>© {year} {SITE.name}. All rights reserved.</p>
           <div className="flex items-center gap-5">
             <Link href="/privacy" className="hover:text-gold transition-colors">Privacy</Link>
             <Link href="/terms" className="hover:text-gold transition-colors">Terms</Link>

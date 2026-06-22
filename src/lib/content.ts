@@ -22,7 +22,7 @@ export const COPY = {
     ctaSubcopy:
       "Combined auto and dwelling under one policy — get a quote in 15 minutes from carriers who understand what a toter home actually is.",
     description:
-      "Toter Home Insurance is a specialty program by Contractors Choice Agency — serving toter home owners and race team haulers across all 50 states since 2005.",
+      "Toter Home Insurance — specialty combined auto and dwelling programs for toter home owners and race team haulers across all 50 states since 2005.",
   },
   servicesGrid: {
     eyebrow: "Coverage lines",
@@ -33,7 +33,7 @@ export const COPY = {
     featuredBadge: "Most important",
   },
   why: {
-    eyebrow: "Why CCA",
+    eyebrow: "Why us",
     h2Lead: "Agents Who Know What",
     h2Highlight: "a Toter Home Actually Is",
     lead: "Most insurance agents don't know the difference between a toter home, a motor coach, and a race hauler. We've been insuring these specialty vehicles for 20 years — and we understand the gap between standard auto and standard homeowners that leaves toter owners uninsured.",
@@ -73,13 +73,13 @@ export const COPY = {
     defaultTitleHighlight: "Toter Home Insurance Questions",
   },
   servicesPage: {
-    metaTitle: "Toter Home Insurance Coverage Lines | Race Hauler | CCA",
+    metaTitle: "Toter Home Insurance Coverage Lines | Race Hauler",
     metaDescription:
       "All the coverage a toter home owner needs — combined auto/dwelling, race hauler, living quarters rider, scheduled equipment, custom conversion, and inland marine. Licensed all 50 states.",
     h1Lead: "Toter Home Insurance",
     h1Highlight: "Coverage Lines",
     lead: "Combined auto and dwelling, race team hauler, living quarters riders, and inland marine — we build complete specialty programs for toter home owners and competition teams.",
-    ogTitle: "Toter Home Insurance Coverage Lines | CCA",
+    ogTitle: "Toter Home Insurance Coverage Lines",
     ogDescription:
       "Specialty coverage for toter homes and race haulers — combined auto/dwelling, living quarters, scheduled equipment, inland marine. Fast quotes from specialty carriers.",
     ctaTitle: "Build Your Toter Home Coverage Program",
@@ -87,13 +87,13 @@ export const COPY = {
       "Tell us about your toter, conversion, and what you haul — we'll design a program that covers everything.",
   },
   blogPage: {
-    metaTitle: "Toter Home Insurance Blog | Race Hauler Coverage Guides | CCA",
+    metaTitle: "Toter Home Insurance Blog | Race Hauler Coverage Guides",
     metaDescription:
       "Expert guides for toter home owners and race teams — combined auto/dwelling coverage, race hauler programs, living quarters riders, and specialty insurance tips.",
     h1Lead: "Toter Home",
     h1Highlight: "Insurance Guides",
     lead: "Coverage education for toter home owners and race teams — from understanding combined auto/dwelling policies to insuring your race cars and competition equipment.",
-    ogTitle: "Toter Home Insurance Blog | CCA",
+    ogTitle: "Toter Home Insurance Blog",
     ogDescription:
       "Insurance guides for toter home owners and race teams. Combined auto/dwelling, race hauler, living quarters, inland marine — written for the motorsport community.",
   },
@@ -103,19 +103,19 @@ export const COPY = {
     category: "Specialty Vehicle & Dwelling Insurance",
   },
   about: {
-    metaTitle: "About Toter Home Insurance | CCA — Specialty Hauler Programs",
+    metaTitle: "About Toter Home Insurance | Specialty Hauler Programs",
     metaDescription:
-      "Toter Home Insurance is a specialty program by Contractors Choice Agency. Licensed in all 50 states since 2005, serving toter home owners and race teams nationwide.",
+      "Toter Home Insurance — licensed in all 50 states since 2005, serving toter home owners and race teams nationwide with specialty combined auto and dwelling programs.",
     h1Lead: "Specialty Coverage Built by",
     h1Highlight: "People Who Know the Circuit",
-    lead: "Contractors Choice Agency has specialized in non-standard vehicle and specialty dwelling programs since 2005. We've spent 20 years building coverage for the things that don't fit standard categories — and toter homes are a perfect example.",
-    imageAlt: "Toter Home Insurance team — Contractors Choice Agency",
+    lead: "We have specialized in non-standard vehicle and specialty dwelling programs since 2005. Twenty years building coverage for the things that don't fit standard categories — and toter homes are a perfect example.",
+    imageAlt: "Toter Home Insurance team",
     storyEyebrow: "Our story",
     storyTitle: "Two Decades Covering What Others Won't",
     storyLead:
       "Toter Home Insurance launched because toter home owners kept hitting the same wall: auto insurers wouldn't cover the dwelling portion, homeowners insurers wouldn't cover the vehicle, and nobody had a combined solution that actually worked at the racetrack. We built the combined program — and 20 years later, we're the go-to source for race teams, toter home owners, and competition haulers across the country.",
     timeline: [
-      { year: "2005", title: "CCA Founded", desc: "Contractors Choice Agency opens in Chandler, AZ, focusing on specialty and non-standard insurance programs." },
+      { year: "2005", title: "Founded", desc: "Toter Home Insurance opens in Chandler, AZ, focusing on specialty and non-standard vehicle and dwelling programs." },
       { year: "2010", title: "Specialty Hauler Program", desc: "Race team hauler and competition transporter coverage program launched for the motorsport community." },
       { year: "2014", title: "Combined Auto/Dwelling Solution", desc: "First combined auto and dwelling policy program for toter homes developed with specialty carrier partners." },
       { year: "2018", title: "Living Quarters Rider Expansion", desc: "Living quarters rider program expanded to cover conversion craftsmanship and custom residential features." },
