@@ -243,13 +243,13 @@ export const HOME_FAQS = [
 ];
 
 export const GENERAL_FAQS = [
-  { q: "Is Contractors Choice Agency licensed in my state?", a: "Yes. Contractors Choice Agency is licensed in all 50 states and actively writes toter home and race hauler programs nationwide." },
+  { q: "Is Toter Home Insurance licensed in my state?", a: "Yes. We are licensed in all 50 states and actively write toter home and race hauler programs nationwide." },
   { q: "How do I file a claim on my toter home?", a: "Contact your carrier's claims department directly using the number on your policy, or call us at 844-967-5247. Combined auto/dwelling claims go through one adjuster for both exposures — that\\u2019s the advantage of a combined program." },
   { q: "Can I pay my premium monthly?", a: "Many of our specialty carrier partners offer payment plans. We\\u2019ll present options with your quote." },
-  { q: "What is NPN 8608479?", a: "NPN 8608479 is the National Producer Number for Contractors Choice Agency. Verify our license at the NIPR website." },
+  { q: "What is NPN 8608479?", a: "NPN 8608479 is our National Producer Number. Verify our license at the NIPR website." },
   { q: "How do I add new equipment to my scheduled equipment rider?", a: "Call or email us. Adding items to your scheduled equipment rider is a quick endorsement. Provide the item description and value and we\\u2019ll update your policy." },
   { q: "Do you work with specific carriers for toter home programs?", a: "Yes. We have relationships with specialty carriers experienced in toter home and race hauler programs. We match your specific situation to the right market." },
-  { q: "What\\u2019s your address?", a: "Contractors Choice Agency — 12220 E Riggs Road, Suite #105, Chandler, AZ 85249. We serve clients nationally by phone and email." },
+  { q: "What\\u2019s your address?", a: "Toter Home Insurance — 12220 E Riggs Road, Suite #105, Chandler, AZ 85249. We serve clients nationally by phone and email." },
   { q: "What are your business hours?", a: "Monday through Friday, 8am to 5pm Mountain Standard Time. Quote requests can be submitted online anytime." },
   { q: "Can I get proof of insurance immediately?", a: "Yes. Once your policy is bound, we issue your certificate of insurance immediately — same day in most cases." },
   { q: "What if my toter is currently being built by a conversion company?", a: "Contact us as your toter nears completion. We can have your combined program ready to bind the day you take possession. During the build, the conversion shop\\u2019s policy typically covers the vehicle." },

@@ -6,7 +6,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: `How ${SITE.name} and Contractors Choice Agency collect, use, and protect your information.`,
+  description: `How ${SITE.name} collects, uses, and protects your information.`,
   alternates: { canonical: `${SITE.url}/privacy` },
   robots: { index: false, follow: true },
 };
@@ -29,7 +29,7 @@ export default function PrivacyPage() {
               <p>When you request a quote or contact us, we may collect:</p>
               <ul>
                 <li>Your name, business name, and contact details (email, phone, address)</li>
-                <li>Information about your dairy and operations needed to quote insurance (herd size, equipment value, payroll, loss history)</li>
+                <li>Information about your toter home and operations needed to quote insurance (vehicle details, conversion value, equipment, loss history)</li>
                 <li>Communications you send us and non-identifying usage data about your visit</li>
               </ul>
 

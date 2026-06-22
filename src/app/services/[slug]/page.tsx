@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: service.description,
     keywords: undefined,
     alternates: { canonical: url },
-    openGraph: { title: `${service.title} ${COPY.serviceDetail.h1Suffix} | Contractors Choice Agency`, description: service.description, url },
+    openGraph: { title: `${service.title} ${COPY.serviceDetail.h1Suffix} | ${SITE.name}`, description: service.description, url },
   };
 }
 
@@ -129,7 +129,7 @@ export default async function ServiceDetailPage({ params }: Props) {
               </FadeIn>
               <FadeIn delay={0.16}>
                 <div className="rounded-3xl bg-white border border-adobe shadow-card p-7 h-full">
-                  <div className="flex items-center gap-2.5 mb-5"><span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-gold/15 text-gold-dark"><Target className="h-5 w-5" strokeWidth={2.2} /></span><h2 className="font-heading font-bold text-xl text-espresso">Why CCA</h2></div>
+                  <div className="flex items-center gap-2.5 mb-5"><span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-gold/15 text-gold-dark"><Target className="h-5 w-5" strokeWidth={2.2} /></span><h2 className="font-heading font-bold text-xl text-espresso">Why us</h2></div>
                   <ul className="space-y-3">{detail.whyCca.map((c) => (<li key={c} className="flex items-start gap-2.5 text-cocoa text-[0.95rem] leading-relaxed"><CheckCircle2 className="h-5 w-5 text-clay flex-shrink-0 mt-0.5" /><span>{c}</span></li>))}</ul>
                 </div>
               </FadeIn>
